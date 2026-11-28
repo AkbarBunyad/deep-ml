@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T00:57:21.056Z",
+  "generated_at": "2026-11-28T12:47:53.584Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -65,6 +65,19 @@
       "last_pushed_at": "2026-11-28T00:57:20.420Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:900": {
+      "kind": "problem",
+      "id": "900",
+      "title": "Implement Conv2d with `unfold`",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/900",
+      "path": "problems/0900-implement-conv2d-with-unfold",
+      "first_solved_at": "2026-11-28T12:47:52.547Z",
+      "last_pushed_at": "2026-11-28T12:47:52.547Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
