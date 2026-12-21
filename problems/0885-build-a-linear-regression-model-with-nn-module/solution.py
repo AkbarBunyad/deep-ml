@@ -1,0 +1,18 @@
+import torch
+import torch.nn as nn
+
+class LinearRegression(nn.Module):
+    def __init__(self, in_features: int, out_features: int):
+        super().__init__()
+        self.linear = nn.Linear(in_features, out_features)
+
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return self.linear(x)
+
+"""
+model = LinearRegression(3, 1)
+print(model)
+print(model.linear.weight)
+print(model.linear.bias)
+"""
